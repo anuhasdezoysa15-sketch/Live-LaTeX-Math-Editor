@@ -1,0 +1,17 @@
+{
+  "name": "live-latex-editor",
+  "version": "1.0.0",
+  "description": "A live LaTeX editor with real-time collaboration features.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "author": "Jules",
+  "license": "MIT"
+}
